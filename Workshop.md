@@ -18,5 +18,5 @@ and try to create intent.md in folder ./outputs/login/ with use template @intent
 
 ## 3. Review code
 ```
-/review-code
+/review-code in folder @demo-web01
 ```
