@@ -41,5 +41,5 @@ pip list
 
 Run
 ```
-/ui-test-with-robot
+/ui-test-with-robot create test case in folder @demo-web01
 ```
