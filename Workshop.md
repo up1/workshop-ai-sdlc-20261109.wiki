@@ -25,3 +25,8 @@ and try to create intent.md in folder ./outputs/login/ with use template @intent
 ```
 /review-code in folder @demo-web01
 ```
+
+## 5. UI testing with Robotframework + SeleniumLibrary
+```
+/ui-test-with-robot
+```
