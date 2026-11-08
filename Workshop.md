@@ -27,6 +27,19 @@ and try to create intent.md in folder ./outputs/login/ with use template @intent
 ```
 
 ## 5. UI testing with Robotframework + SeleniumLibrary
+Install and Config
+```
+pip install robotframework
+pip install robotframework-seleniumlibrary
+
+robot --version
+
+pip list
+
+
+```
+
+Run
 ```
 /ui-test-with-robot
 ```
