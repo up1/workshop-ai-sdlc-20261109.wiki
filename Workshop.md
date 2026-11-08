@@ -49,3 +49,6 @@ Flow :: success to by coffee
 4. Check total prices in cart = 17.00
 5. Checkout with name=demo and email=demo@xxx.com
 ```
+
+Install playwright-mcp to improve knowledge of AI Agent
+* https://playwright.dev/
