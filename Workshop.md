@@ -1,6 +1,6 @@
 # Workshop
 ```
-user intent => create intent.md => create spec.md => create plan.md
+user intent => create intent.md => create spec.md 
 ```
 
 
@@ -14,4 +14,9 @@ and try to create intent.md in folder ./outputs/login/ with use template @intent
 ## 2. Intent to spec
 ```
 /to-spec generate spec from intent @outpits/login/intent.md
+```
+
+## 3. Review code
+```
+/review-code
 ```
