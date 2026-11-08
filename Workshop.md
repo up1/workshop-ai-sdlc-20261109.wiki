@@ -1,4 +1,7 @@
 # Workshop
+```
+user intent => create intent.md => create spec.md => create plan.md
+```
 
 
 ## 1. Clarify requirement
