@@ -35,11 +35,17 @@ pip install robotframework-seleniumlibrary
 robot --version
 
 pip list
-
-
 ```
 
 Run
 ```
 /ui-test-with-robot create test case in folder @demo-web01
+
+
+Flow :: success to by coffee
+1. go to https://seleniumbase.io/coffee/
+2. Choose a americano and a espresso
+3. Check cart = 2 items
+4. Check total prices in cart = 17.00
+5. Checkout with name=demo and email=demo@xxx.com
 ```
