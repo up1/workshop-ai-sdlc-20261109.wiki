@@ -16,7 +16,12 @@ and try to create intent.md in folder ./outputs/login/ with use template @intent
 /to-spec generate spec from intent @outpits/login/intent.md
 ```
 
-## 3. Review code
+## 3. Develop
+```
+/web-developer
+```
+
+## 4. Review code
 ```
 /review-code in folder @demo-web01
 ```
